@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 export const SITE_URL = "https://portfolio.reactiveferdous.com";
 export const SITE_HOST = "portfolio.reactiveferdous.com";
-export const DEFAULT_OG_IMAGE = `${SITE_URL}/og-image.jpg`;
+export const DEFAULT_OG_IMAGE = `${SITE_URL}/og-white-label.jpg`;
 
 export const SITE_NAME = "Ferdous Ahmed";
 export const SITE_DESCRIPTION =
