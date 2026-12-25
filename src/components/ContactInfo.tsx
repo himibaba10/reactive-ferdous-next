@@ -57,9 +57,9 @@ const ContactInfo = () => {
           Email:{" "}
           <a
             className="underline underline-offset-2"
-            href="mailto:contact@reactiveferdous.com"
+            href="mailto:himibaba10@gmail.com"
           >
-            contact@reactiveferdous.com
+            himibaba10@gmail.com
           </a>
         </li>
       </ul>

@@ -112,7 +112,7 @@ const ContactForm = () => {
             </p>
             <p className='text-zinc-200 text-sm leading-relaxed'>
               Thanks — check your inbox for a confirmation from{' '}
-              <span className='text-white'>contact@reactiveferdous.com</span>.
+              <span className='text-white'>himibaba10@gmail.com</span>.
               I&apos;ll reply personally within one business day.
             </p>
           </div>
@@ -120,8 +120,8 @@ const ContactForm = () => {
         {state.errors && (
           <p className='text-red-300 text-sm mt-2'>
             Something went wrong. Email{' '}
-            <a className='underline' href='mailto:contact@reactiveferdous.com'>
-              contact@reactiveferdous.com
+            <a className='underline' href='mailto:himibaba10@gmail.com'>
+              himibaba10@gmail.com
             </a>{' '}
             instead.
           </p>

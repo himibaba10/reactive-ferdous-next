@@ -38,10 +38,10 @@ export default function Privacy() {
           &ldquo;us&rdquo;, &ldquo;our&rdquo;). For anything in this policy, or
           to exercise any of the rights below, email{' '}
           <a
-            href='mailto:contact@reactiveferdous.com'
+            href='mailto:himibaba10@gmail.com'
             className='text-secondary underline underline-offset-2'
           >
-            contact@reactiveferdous.com
+            himibaba10@gmail.com
           </a>
           .
         </P>
@@ -185,10 +185,10 @@ export default function Privacy() {
         <P>
           To exercise any of these, email{' '}
           <a
-            href='mailto:contact@reactiveferdous.com'
+            href='mailto:himibaba10@gmail.com'
             className='text-secondary underline underline-offset-2'
           >
-            contact@reactiveferdous.com
+            himibaba10@gmail.com
           </a>
           . If you are in the UK or the EEA, you also have the right to complain
           to your local data protection authority.

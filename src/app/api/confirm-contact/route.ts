@@ -65,7 +65,7 @@ export async function POST(req: NextRequest) {
     body: JSON.stringify({
       from: FROM,
       to: [email],
-      reply_to: 'contact@reactiveferdous.com',
+      reply_to: 'himibaba10@gmail.com',
       subject: 'We got your message — Ferdous Ahmed',
       html: confirmationHtml(name),
     }),
