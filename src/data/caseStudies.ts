@@ -216,7 +216,7 @@ export const caseStudies = [
 
     // --- Body ---
     context:
-      'The starting point was the live LRA Services homepage, a site I originally built with Elementor Pro. The goal was to reproduce its design in a block theme. Only the homepage is rebuilt, and the live client site still runs on Elementor.',
+      'The starting point was the live LRA Services homepage, a site I originally built with Elementor Pro. The goal was to reproduce its design in a block theme. Only the homepage is rebuilt, and the live client site still runs on Elementor. The demo is hidden from search engines, so its PageSpeed SEO score is not listed.',
     problem:
       'A page builder brings its own markup, stylesheets and plugins to every page. I wanted to find out how much of this design WordPress can handle on its own, and where custom code is still needed.',
     approach: [
@@ -236,18 +236,19 @@ export const caseStudies = [
     results: [
       {
         label: 'Elements on the page',
-        value: '1,074 → 480',
+        value: '1,069 → 477',
         note: 'Elementor original vs block theme',
       },
       { label: 'Stylesheet files', value: '39 → 5' },
-      { label: 'Network requests', value: '58 → 41' },
+      { label: 'PageSpeed performance', value: '97', note: 'Demo only, mobile, one run' },
+      { label: 'PageSpeed accessibility', value: '95' },
+      { label: 'PageSpeed best practices', value: '100' },
     ],
     proof: [
       {
         src: '/case-studies/lra-services-gutenberg/proof-1.webp',
         alt: 'The FAQ section and footer of the block theme rebuild',
-        caption:
-          'The FAQ and footer. Leaner markup did not make the page lighter yet: it transfers about 709 KB against 487 KB for the original, so that is the next thing to work on.',
+        caption: 'The FAQ and footer of the rebuild.',
         width: 1600,
         height: 810,
       },
