@@ -9,7 +9,7 @@ export default function AboutIntro() {
       </AnimatedHeading>
       <p className="text-base sm:text-xl mb-10 text-zinc-300 leading-relaxed max-w-xl">
         I&apos;m Ferdous Ahmed, a WordPress developer with over 4 years of experience and a
-        Fiverr Level 2 Seller. I build sites with Elementor and Gutenberg, set up WooCommerce
+        Fiverr Level 1 Seller. I build sites with Elementor and Gutenberg, set up WooCommerce
         stores and fix slow websites.
         <br />
         <br />
