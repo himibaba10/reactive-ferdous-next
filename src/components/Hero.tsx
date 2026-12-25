@@ -1,7 +1,5 @@
 import HeroImage from '@/components/client/HeroImage';
 import HeroInfo from '@/components/client/HeroInfo';
-import HeroLeftImage from '@/components/client/HeroLeftImage';
-import HeroRightImage from '@/components/client/HeroRightImage';
 
 const Hero = () => {
   return (
@@ -14,8 +12,6 @@ const Hero = () => {
     >
       <HeroInfo />
       <div className='relative mt-8 sm:mt-16 text-center'>
-        <HeroLeftImage />
-        <HeroRightImage />
         <HeroImage />
       </div>
     </div>

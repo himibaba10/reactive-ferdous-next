@@ -45,8 +45,8 @@ export default function Popup() {
         </h2>
 
         <p className="text-zinc-400 mb-8 leading-relaxed">
-          We will look at your site&rsquo;s speed, SEO and conversion blockers, then walk you
-          through exactly what we would change.{' '}
+          I will look at your site&rsquo;s speed, SEO and conversion blockers, then walk you
+          through exactly what I would change.{' '}
           <strong className="text-white">No cost, no obligation.</strong>
         </p>
 

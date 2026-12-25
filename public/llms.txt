@@ -7,6 +7,7 @@ Portfolio site for Ferdous Ahmed. Use the links below to discover services, cont
 ## Pages
 
 - [Home](https://portfolio.reactiveferdous.com/): Main portfolio landing page
+- [White-Label WordPress](https://portfolio.reactiveferdous.com/white-label): Elementor, Gutenberg and WooCommerce development for agencies
 - [Web Development](https://portfolio.reactiveferdous.com/services/web-development/): Custom apps, WordPress, and SEO-focused websites
 - [Graphic Design](https://portfolio.reactiveferdous.com/services/graphic-design/): Branding, marketing, and visual identity work
 - [Figma UI/UX Design](https://portfolio.reactiveferdous.com/services/figma-design/): Interface design and interactive prototypes

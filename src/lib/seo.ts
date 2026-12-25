@@ -6,7 +6,7 @@ export const DEFAULT_OG_IMAGE = `${SITE_URL}/og-image.jpg`;
 
 export const SITE_NAME = "Ferdous Ahmed";
 export const SITE_DESCRIPTION =
-  "We partner with businesses to deliver digital solutions that solve real problems. Specializing in Web Development, Graphic Design, and Figma Design.";
+  "White-label WordPress developer for agencies. Elementor, Gutenberg and WooCommerce websites built under your agency name.";
 
 export const SOCIAL_PROFILES = [
   "https://www.facebook.com/ferdoushimel10",
@@ -115,7 +115,7 @@ export function buildHomeJsonLd() {
         name: SITE_NAME,
         url: SITE_URL,
         image: DEFAULT_OG_IMAGE,
-        jobTitle: "Web Developer & Designer",
+        jobTitle: "White-Label WordPress Developer",
         description: SITE_DESCRIPTION,
         sameAs: [...SOCIAL_PROFILES],
         worksFor: { "@id": businessId },

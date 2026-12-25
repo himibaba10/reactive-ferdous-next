@@ -4,10 +4,8 @@ import Link from 'next/link';
 import * as m from 'motion/react-m';
 import {
   MdWeb,
-  MdOutlineDesignServices,
-  MdOutlineBrush,
+  MdOutlineHandshake,
   MdArrowForward,
-  MdOutlineFormatShapes,
 } from 'react-icons/md';
 import type { ReactNode } from 'react';
 
@@ -21,6 +19,14 @@ type ServiceItem = {
 
 const services: ServiceItem[] = [
   {
+    id: 5,
+    title: 'White-Label WordPress',
+    description:
+      'Elementor, Gutenberg and WooCommerce builds delivered under your agency name, with an NDA if you need one.',
+    icon: <MdOutlineHandshake size={40} className="text-secondary" />,
+    url: '/white-label',
+  },
+  {
     id: 1,
     title: 'Web Development',
     description:
@@ -28,30 +34,12 @@ const services: ServiceItem[] = [
     icon: <MdWeb size={40} className="text-secondary" />,
     url: '/services/web-development',
   },
-  {
-    id: 2,
-    title: 'Graphic Design',
-    description:
-      'Stand out from the crowd with premium, eye-catching visual identities and marketing assets designed to elevate your brand.',
-    icon: <MdOutlineBrush size={40} className="text-secondary" />,
-    url: '/services/graphic-design',
-  },
-  {
-    id: 3,
-    title: 'Figma UI/UX Design',
-    description:
-      'We craft beautiful, user-centric interfaces in Figma that provide seamless experiences, micro-animations, and high conversion rates.',
-    icon: <MdOutlineDesignServices size={40} className="text-secondary" />,
-    url: '/services/figma-design',
-  },
-  {
-    id: 4,
-    title: 'Logo Design',
-    description:
-      'We create distinctive, memorable logos that capture the essence of your business and serve as the cornerstone of your brand identity.',
-    icon: <MdOutlineFormatShapes size={40} className="text-secondary" />,
-    url: '/services/logo-design',
-  },
+];
+
+const designServices = [
+  { title: 'Figma UI/UX Design', url: '/services/figma-design' },
+  { title: 'Graphic Design', url: '/services/graphic-design' },
+  { title: 'Logo Design', url: '/services/logo-design' },
 ];
 
 export default function ServicesGrid() {
@@ -68,8 +56,9 @@ export default function ServicesGrid() {
   };
 
   return (
+    <>
     <m.div
-      className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-7xl mx-auto"
+      className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto"
       variants={containerVariants}
       initial="hidden"
       whileInView="visible"
@@ -101,5 +90,19 @@ export default function ServicesGrid() {
         </m.div>
       ))}
     </m.div>
+
+    <p className="mt-10 text-center text-zinc-400">
+      Need design too? I can handle it with trusted designers:{' '}
+      {designServices.map((service) => (
+        <Link
+          key={service.url}
+          href={service.url}
+          className="inline-block mx-2 text-secondary underline underline-offset-4"
+        >
+          {service.title}
+        </Link>
+      ))}
+    </p>
+    </>
   );
 }

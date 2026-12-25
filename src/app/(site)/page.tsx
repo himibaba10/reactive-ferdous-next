@@ -8,14 +8,37 @@ import LogoSlider from '@/components/LogoSlider';
 import Portfolio from '@/components/Portfolio';
 import Reviews from '@/components/Reviews';
 import Services from '@/components/Services';
+import Stats from '@/components/Stats';
 import { buildHomeJsonLd, createPageMetadata, SITE_DESCRIPTION } from '@/lib/seo';
 import { Suspense } from 'react';
 
 export const metadata = createPageMetadata({
-  title: 'Ferdous Ahmed | Web Developer & Designer',
+  title: 'White-Label WordPress Developer for Agencies | Ferdous Ahmed',
   description: SITE_DESCRIPTION,
   path: '/',
 });
+
+const homeFaqs = [
+  {
+    question: 'Do you work white-label?',
+    answer:
+      'Yes. I work under your agency name, take no credit, never contact your clients and can sign an NDA.',
+  },
+  {
+    question: 'How long does a project take?',
+    answer:
+      'A landing page takes 3 to 5 business days once the design is ready. For larger sites I agree a timeline with you before starting.',
+  },
+  {
+    question: 'How is pricing worked out?',
+    answer:
+      'Pricing is per project and depends on the number of pages, the features and the deadline. Send me the brief and I will quote it.',
+  },
+  {
+    question: 'What happens after delivery?',
+    answer: 'You get 30 days of free bug fixes on the work I delivered.',
+  },
+];
 
 const sectionFallback = (
   <div className='min-h-30 flex items-center justify-center text-zinc-400'>
@@ -31,25 +54,29 @@ export default function HomePage() {
       <Suspense fallback={sectionFallback}>
         <LogoSlider />
       </Suspense>
+      <Stats />
       <About />
       <Services />
       <Suspense fallback={sectionFallback}>
         <Portfolio />
       </Suspense>
       <LeadBanner
-        text="Not sure where to start? Let's map out your strategy."
-        buttonText='Get a Free Audit'
-        message="Hi Team, I'd like to get a free website audit!"
+        text="Have a client project waiting for a developer?"
+        buttonText='Send Me the Brief'
+        message="Hi Ferdous, I have a client project I'd like to discuss."
       />
       <Suspense fallback={sectionFallback}>
         <Reviews />
       </Suspense>
       <LeadBanner
-        text='Ready to become our next success story?'
+        text='Need an extra pair of hands on your team?'
         buttonText='Discuss Your Project'
-        message="Hi Team, I'm ready to become your next success story!"
+        message="Hi Ferdous, I'd like to talk about white-label work."
       />
-      <FAQ />
+      <FAQ
+        faqs={homeFaqs}
+        description="Common questions agencies ask before we start working together."
+      />
       <Contact />
     </>
   );

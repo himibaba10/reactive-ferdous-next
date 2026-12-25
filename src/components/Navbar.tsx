@@ -14,7 +14,7 @@ const Navbar = () => {
   return (
     <nav className='z-50 sticky top-0 backdrop-blur-xl py-3.5'>
       <div className='flex items-center section justify-between'>
-        <div className='sm:w-1/4'>
+        <div className='shrink-0 sm:mr-6'>
           <Link
             href='/'
             onClick={() => {
@@ -35,14 +35,14 @@ const Navbar = () => {
           </Link>
         </div>
 
-        <div className='flex items-center gap-10'>
+        <div className='flex flex-1 items-center justify-end gap-6 xl:gap-10'>
           <NavLinks
             active={active}
             setActive={setActive}
             showMenu={showMenu}
             setShowMenu={setShowMenu}
           />
-          <div className='max-sm:hidden'>
+          <div className='max-lg:hidden'>
             <ContactButton>Contact</ContactButton>
           </div>
         </div>

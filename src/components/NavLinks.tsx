@@ -18,6 +18,7 @@ const NavLinks = ({ active, setActive, showMenu, setShowMenu }) => {
   ];
 
   const mainLinks = [
+    { name: 'Agencies', url: '/white-label' },
     { name: 'Case Studies', url: '/work' },
     { name: 'Blog', url: '/blog' },
     { name: 'About', url: '/#about' },
@@ -84,7 +85,7 @@ const NavLinks = ({ active, setActive, showMenu, setShowMenu }) => {
   return (
     <>
       {/* Desktop navigation */}
-      <div className='hidden sm:flex flex-1 w-1/2 justify-center items-center space-x-6 lg:space-x-10 uppercase text-sm lg:text-base font-medium relative'>
+      <div className='hidden sm:flex flex-1 justify-center items-center whitespace-nowrap space-x-4 xl:space-x-8 uppercase text-sm lg:text-base font-medium relative'>
         {/* Services Dropdown */}
         <div className='relative group'>
           <button className='flex items-center text-white hover:text-secondary transition-colors uppercase'>

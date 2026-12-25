@@ -12,6 +12,7 @@ const staticRoutes: {
   priority: number;
 }[] = [
   { path: '/', changeFrequency: 'weekly', priority: 1 },
+  { path: '/white-label', changeFrequency: 'monthly', priority: 0.9 },
   {
     path: '/services/web-development',
     changeFrequency: 'monthly',

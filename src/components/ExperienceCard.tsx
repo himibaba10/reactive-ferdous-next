@@ -7,26 +7,6 @@ const ExperienceCard = () => {
       <p className='text-4xl leading-tight mt-2 mb-10'>years experience working</p>
       <PrimaryButton 
         width='w-full' 
-        href='https://drive.google.com/file/d/1TlDFKwKvLif3o3joopWGLU8O47gTQKED/view?usp=sharing' 
-        target='_blank' 
-        rel='noopener noreferrer' 
-        className='mb-3'
-      >
-        RESUME
-      </PrimaryButton>
-      
-      <PrimaryButton 
-        width='w-full' 
-        href='https://drive.google.com/file/d/1fWVnDaAg98PtnXyHNOiDojuXjktX-8rk/view?usp=sharing' 
-        target='_blank' 
-        rel='noopener noreferrer' 
-        className='mb-3'
-      >
-        CV
-      </PrimaryButton>
-      
-      <PrimaryButton 
-        width='w-full' 
         href='https://www.github.com/himibaba10' 
         target='_blank' 
         rel='noopener noreferrer'

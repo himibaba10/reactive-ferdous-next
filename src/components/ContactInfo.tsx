@@ -11,13 +11,6 @@ const ContactInfo = () => {
       <Heading className="text-6xl text-secondary mb-5">
         Ready to Start Your Project?
       </Heading>
-      <div className="bg-zinc-800/80 border border-zinc-700 p-4 rounded-xl mb-6 inline-block">
-        <p className="text-sm text-secondary font-bold mb-1">🔥 Limited Availability</p>
-        <p className="text-sm text-zinc-300">
-          Due to high demand and our commitment to quality, we only take on <span className="text-white font-bold">2 new projects</span> per month.
-        </p>
-      </div>
-
       <p className="text-lg text-zinc-300 max-w-md leading-relaxed mb-6">
         Let's discuss how we can work together to build a digital solution that helps your business grow.
       </p>

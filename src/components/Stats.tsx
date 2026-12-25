@@ -1,7 +1,7 @@
 const stats = [
   { value: '4+', label: 'Years Experience' },
-  { value: '50+', label: 'Projects Completed' },
-  { value: '100%', label: 'Client Satisfaction' },
+  { value: '200+', label: 'Websites via Fiverr Orders' },
+  { value: '40+', label: 'Clients' },
 ];
 
 export default function Stats() {

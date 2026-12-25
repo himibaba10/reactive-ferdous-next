@@ -83,8 +83,7 @@ export default async function Reviews() {
       <div className="text-center mb-16 relative z-10">
         <Heading className="text-4xl sm:text-6xl mb-4">Client Success Stories</Heading>
         <p className="text-zinc-400 max-w-2xl mx-auto text-lg">
-          Don&apos;t just take our word for it. Check out what our clients have to say about the
-          results we&apos;ve achieved together.
+          What clients have said about the work and what it was like to work together.
         </p>
       </div>
 

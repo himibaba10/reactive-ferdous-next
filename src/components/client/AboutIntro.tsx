@@ -5,18 +5,17 @@ export default function AboutIntro() {
   return (
     <div className="animate-about-intro">
       <AnimatedHeading className="font-bebas text-5xl sm:text-7xl text-secondary mb-6 text-left">
-        Who Are We?
+        Who Am I?
       </AnimatedHeading>
       <p className="text-base sm:text-xl mb-10 text-zinc-300 leading-relaxed max-w-xl">
-        We don&apos;t just write code; we build digital assets that generate revenue. With over 4
-        years of experience specializing in WordPress and modern web infrastructure, we bridge the
-        gap between stunning design and high-converting architecture.
+        I&apos;m Ferdous Ahmed, a WordPress developer with over 4 years of experience and a
+        Fiverr Level 2 Seller. I build sites with Elementor and Gutenberg, set up WooCommerce
+        stores and fix slow websites.
         <br />
         <br />
-        Our philosophy is simple: your website shouldn&apos;t be an expense—it should be your
-        hardest-working sales engine. Whether you need a lead-optimized WordPress funnel or a custom
-        React application, we engineer solutions focused entirely on maximizing your Return on
-        Investment (ROI).
+        Agencies bring me in when they have more work than developers. You keep the client
+        relationship, and I deliver the build under your name. I also work with React and Next.js
+        when a project needs it.
       </p>
       <a href="#portfolio">
         <PrimaryButton>SEE OUR PROJECTS</PrimaryButton>
