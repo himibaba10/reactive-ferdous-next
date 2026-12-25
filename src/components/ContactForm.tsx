@@ -89,7 +89,7 @@ const ContactForm = () => {
             name='description'
             required
             rows={4}
-            placeholder="Have something to say? We'd love to hear! :D"
+            placeholder="Have something to say? I'd love to hear it!"
             className={`${fieldClass} resize-none`}
           />
         </m.div>
@@ -99,7 +99,7 @@ const ContactForm = () => {
           </PrimaryButton>
         </div>
         <p className='text-xs text-secondary/80'>
-          We only use your details to reply. See our{' '}
+          I only use your details to reply. See our{' '}
           <Link href='/privacy' className='underline underline-offset-2'>
             Privacy Policy
           </Link>

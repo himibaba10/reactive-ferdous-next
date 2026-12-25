@@ -4,7 +4,7 @@ import FigmaDesign from "./FigmaDesignContent";
 export const metadata = createPageMetadata({
   title: "Figma UI/UX Design | Ferdous",
   description:
-    "Expert UI/UX design services in Figma. We create intuitive, highly-converting, and stunning user interfaces that maximize ROI for web and mobile applications.",
+    "UI/UX design in Figma for web and mobile apps: wireframes, prototypes and design systems ready for developers.",
   path: "/services/figma-design",
 });
 

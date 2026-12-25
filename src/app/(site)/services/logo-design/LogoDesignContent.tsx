@@ -45,12 +45,12 @@ export default function LogoDesign() {
     {
       question: 'Why does a custom logo cost more than a template?',
       answer:
-        "A professional logo isn't just a pretty graphic; it's a strategic business asset. Cheap templates won't differentiate you or build trust. A custom logo is thoroughly researched, unique to your business, and designed specifically to generate a measurable return on investment (ROI) by elevating your brand's perceived value in the market.",
+        "A professional logo isn't just a pretty graphic; it's a strategic business asset. Cheap templates won't differentiate you or build trust. A custom logo is thoroughly researched, unique to your business, and designed to make your brand look credible.",
     },
     {
-      question: 'How does a new logo improve my business ROI?',
+      question: 'How does a new logo help my business?',
       answer:
-        'A strong visual identity increases brand recognition, builds instant trust with prospects, and allows you to charge premium prices. Customers literally judge a book by its cover, and a premium logo ensures you pass that first critical impression, increasing your conversion rates.',
+        'A strong visual identity increases brand recognition, helps prospects trust you and supports the prices you charge. People judge by first impressions, and a good logo helps yours.',
     },
     {
       question: 'What files will I receive?',
@@ -60,7 +60,7 @@ export default function LogoDesign() {
     {
       question: 'Do you offer complete branding guidelines?',
       answer:
-        'Yes! A logo is just the beginning. We also offer comprehensive brand guidelines that define your typography, color palettes, and strict usage rules to keep your branding perfectly consistent across all digital and print platforms.',
+        'Yes! A logo is just the beginning. I can also arrange brand guidelines that define your typography, color palettes, and strict usage rules to keep your branding perfectly consistent across all digital and print platforms.',
     },
   ];
 
@@ -69,7 +69,7 @@ export default function LogoDesign() {
       <ServiceHero
         title="Logos That Speak"
         highlightedText="Volumes"
-        description="We create distinctive, memorable logos that capture the essence of your business and serve as the cornerstone of your brand identity."
+        description="Distinctive logos that fit your business, made by designers I trust and managed by me."
       />
 
       <AuditBanner serviceName="Logo Design" />
@@ -84,18 +84,14 @@ export default function LogoDesign() {
             <div className="bg-zinc-800/50 p-6 rounded-2xl border border-zinc-700/50 hover:bg-zinc-800 transition-colors">
               <h3 className="text-xl font-bold text-white mb-2">Instant Recognition</h3>
               <p className="text-zinc-400">
-                Your logo is the face of your business. We design marks that are instantly
-                recognizable, helping you capture attention faster in a crowded market and turning
-                casual viewers into loyal customers.
+                Your logo is the face of your business. A recognisable mark helps people notice you and remember you in a crowded market.
               </p>
             </div>
 
             <div className="bg-zinc-800/50 p-6 rounded-2xl border border-zinc-700/50 hover:bg-zinc-800 transition-colors">
-              <h3 className="text-xl font-bold text-white mb-2">Built for Scale & ROI</h3>
+              <h3 className="text-xl font-bold text-white mb-2">Built to Last</h3>
               <p className="text-zinc-400">
-                A professional brand identity isn&apos;t an expense; it&apos;s an investment. Premium
-                branding allows you to command higher prices, build deeper trust, and ultimately
-                drive a higher Return on Investment (ROI).
+                A professional brand identity isn&apos;t an expense; it&apos;s an investment. A consistent brand identity builds trust and keeps working for years.
               </p>
             </div>
 
@@ -123,7 +119,7 @@ export default function LogoDesign() {
 
       <ServiceCards
         title="Logo Design Styles"
-        description="From clean minimalism to complex 3D marks, we tailor the aesthetic to match your brand's unique personality."
+        description="From clean minimalism to complex 3D marks, the style is tailored to match your brand's unique personality."
         cards={cards}
       />
 
@@ -137,7 +133,7 @@ export default function LogoDesign() {
       <FAQ
         faqs={logoFaqs}
         title="Logo Design FAQs"
-        description="Common questions about custom logo design, branding ROI, and how a professional identity can transform your business."
+        description="Common questions about custom logo design and branding."
       />
       <Contact />
     </div>

@@ -5,19 +5,19 @@ const steps = [
     number: '01',
     title: 'Discovery Call',
     description:
-      'We start with a free consultation to map out your business goals, target audience, and specific project requirements.',
+      'We start with a free call to map out your business goals, target audience, and specific project requirements.',
   },
   {
     number: '02',
     title: 'Development',
     description:
-      "We get to work building your custom solution. You'll receive regular updates and prototypes to ensure we are perfectly aligned.",
+      "I build the work and send you regular updates, so we stay aligned.",
   },
   {
     number: '03',
     title: 'Launch & Support',
     description:
-      'We deploy your blazing-fast application to the world. We also provide post-launch support to guarantee everything runs flawlessly.',
+      'I launch the site and fix any bugs free for 30 days afterwards.',
   },
 ];
 
@@ -27,8 +27,7 @@ export default function Process() {
       <div className="text-center mb-16">
         <Heading className="text-4xl sm:text-6xl mb-6">How It Works</Heading>
         <p className="text-zinc-400 max-w-2xl mx-auto text-lg">
-          A seamless, transparent process designed to take you from idea to a revenue-generating
-          application without the stress.
+          A clear, simple process that takes you from idea to a live site.
         </p>
       </div>
 

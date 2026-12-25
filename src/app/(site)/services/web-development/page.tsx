@@ -4,7 +4,7 @@ import WebDevelopment from "./WebDevelopmentContent";
 export const metadata = createPageMetadata({
   title: "Web Development | Custom Apps & WordPress | Ferdous",
   description:
-    "We build lightning-fast, highly-converting custom web applications and lead-generation WordPress sites optimized for performance and SEO.",
+    "Fast WordPress, WooCommerce and Next.js development by Ferdous Ahmed, for businesses and white-label for agencies.",
   path: "/services/web-development",
 });
 

@@ -17,7 +17,7 @@ export default function FloatingWhatsApp() {
   }, []);
 
   const whatsappMessage = encodeURIComponent(
-    "Hi Team, I was looking at your portfolio and I'd like to discuss a project!"
+    "Hi Ferdous, I was looking at your portfolio and I'd like to discuss a project!"
   );
   const whatsappUrl = `https://wa.me/8801997722621?text=${whatsappMessage}`;
 

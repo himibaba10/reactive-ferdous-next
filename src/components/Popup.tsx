@@ -67,7 +67,7 @@ export default function Popup() {
           onClick={closePopup}
           className="block w-full text-center mt-4 text-sm text-zinc-300 hover:text-white underline underline-offset-4 transition-colors"
         >
-          Or message us on WhatsApp
+          Or message me on WhatsApp
         </a>
 
         <button

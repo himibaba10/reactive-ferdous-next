@@ -24,25 +24,25 @@ export default function WebDevelopment() {
     {
       title: 'E-Commerce Platforms',
       description:
-        'Robust, secure online stores built to maximize conversions and handle thousands of products with ease.',
+        'Robust, secure online stores built for easy buying and large product catalogues.',
       icon: <MdOutlineShoppingCart />,
     },
     {
       title: 'Corporate Websites',
       description:
-        "Professional, responsive corporate hubs that establish trust and clearly communicate your company's value proposition.",
+        "Professional, responsive corporate hubs that build trust and explain clearly what your company does.",
       icon: <MdOutlineBusiness />,
     },
     {
       title: 'SaaS Applications',
       description:
-        'Scalable, highly-interactive MERN stack web applications designed to deliver your software service flawlessly.',
+        'Scalable, highly-interactive MERN stack web applications for delivering your software as a service.',
       icon: <MdOutlineCloud />,
     },
     {
       title: 'Landing Pages',
       description:
-        'High-converting, laser-focused single pages optimized for marketing campaigns and lead generation.',
+        'Focused single pages for marketing campaigns and lead generation.',
       icon: <MdOutlineWeb />,
     },
   ];
@@ -50,9 +50,9 @@ export default function WebDevelopment() {
   return (
     <div>
       <ServiceHero
-        title="Custom Web Development That"
-        highlightedText="Drives Revenue"
-        description="Stop losing customers to slow, outdated websites. We specialize in crafting modern, SEO-friendly web solutions designed to maximize your ROI and act as a 24/7 lead magnet for your business."
+        title="WordPress and Web Development Built to"
+        highlightedText="Load Fast"
+        description="I build WordPress, WooCommerce and Next.js sites that match the design, load quickly and are easy to update. Agencies can have the work done white-label."
       >
         <WebDevelopmentHeroDecor />
       </ServiceHero>
@@ -61,32 +61,29 @@ export default function WebDevelopment() {
 
       <section className="section max-w-6xl mx-auto mb-20 px-4">
         <h2 className="text-3xl sm:text-5xl font-bold text-white mb-10 text-center">
-          Our Approach to Web Development
+          How I Approach Web Development
         </h2>
 
         <div className="flex flex-col lg:flex-row gap-12 items-center">
           <div className="flex-1 space-y-6 w-full">
             <div className="bg-zinc-800/50 p-6 rounded-2xl border border-zinc-700/50 hover:bg-zinc-800 transition-colors">
-              <h3 className="text-xl font-bold text-white mb-2">Lead-Generating Solutions</h3>
+              <h3 className="text-xl font-bold text-white mb-2">Built Around Your Goals</h3>
               <p className="text-zinc-400">
-                Your website shouldn&apos;t just look pretty. We build tailored MERN stack apps and
-                WordPress sites optimized from the ground up to capture leads and drive sales.
+                A site should do a job as well as look good. I build WordPress sites and MERN stack apps around what visitors need to do, whether that is buying or getting in touch.
               </p>
             </div>
 
             <div className="bg-zinc-800/50 p-6 rounded-2xl border border-zinc-700/50 hover:bg-zinc-800 transition-colors">
               <h3 className="text-xl font-bold text-white mb-2">SEO & Performance First</h3>
               <p className="text-zinc-400">
-                Faster websites mean lower bounce rates and higher search engine rankings. We write
-                clean, fully SEO-optimized code to ensure maximum visibility and traffic.
+                Faster websites mean lower bounce rates and higher search engine rankings. I write clean code with on-page SEO basics in place, so search engines can read the site.
               </p>
             </div>
 
             <div className="bg-zinc-800/50 p-6 rounded-2xl border border-zinc-700/50 hover:bg-zinc-800 transition-colors">
-              <h3 className="text-xl font-bold text-white mb-2">Conversion & ROI Driven</h3>
+              <h3 className="text-xl font-bold text-white mb-2">Easy to Use</h3>
               <p className="text-zinc-400">
-                Every button, layout, and user journey is mapped out with a conversion-first mindset
-                to guarantee you see a measurable Return on Investment (ROI).
+                Buttons, layouts and page flows are planned so visitors can find things and take the next step without friction.
               </p>
             </div>
           </div>
@@ -126,8 +123,8 @@ export default function WebDevelopment() {
       </section>
 
       <ServiceCards
-        title="What We Build"
-        description="From high-converting landing pages to complex web applications, we have you covered."
+        title="What I Build"
+        description="From landing pages to full web applications."
         cards={cards}
       />
 
@@ -140,7 +137,7 @@ export default function WebDevelopment() {
       <LeadBanner
         text="Ready to start your next web project?"
         buttonText="Discuss Your Project"
-        message="Hi Team, I'm ready to discuss a web development project!"
+        message="Hi Ferdous, I'm ready to discuss a web development project!"
       />
       <Contact />
     </div>

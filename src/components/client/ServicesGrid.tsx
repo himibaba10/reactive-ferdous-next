@@ -30,7 +30,7 @@ const services: ServiceItem[] = [
     id: 1,
     title: 'Web Development',
     description:
-      'We build lightning-fast, high-converting websites and applications tailored to solve your specific business challenges and rank higher on Google.',
+      'Fast WordPress, WooCommerce and Next.js builds shaped around your business, with on-page SEO basics in place.',
     icon: <MdWeb size={40} className="text-secondary" />,
     url: '/services/web-development',
   },

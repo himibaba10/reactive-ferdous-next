@@ -37,22 +37,22 @@ export default function FigmaDesign() {
 
   const figmaFaqs = [
     {
-      question: 'Why should we invest in UI/UX before development?',
+      question: 'Why invest in UI/UX before development?',
       answer:
-        "Changing a design in Figma takes minutes; changing hard-coded features takes days. Investing in professional UI/UX prototyping saves you thousands of dollars in development costs and ensures the final product is actually something your users want.",
+        "Changing a design in Figma takes minutes; changing hard-coded features takes days. Investing in professional UI/UX prototyping can save a lot of development cost and helps confirm the product is something your users want.",
     },
     {
-      question: 'How does good UX design improve ROI?',
+      question: 'How does good UX design help my business?',
       answer:
-        'Good UX removes friction. If users can effortlessly navigate your app, find what they need, and check out without frustration, your conversion rates skyrocket. Every dollar invested in UX yields a massive return in customer retention and sales.',
+        'Good UX removes friction. If users can effortlessly navigate your app, find what they need, and check out without frustration, more of them finish what they came to do and come back.',
     },
     {
       question: 'Do you design for both mobile and web?',
       answer:
-        'Absolutely. We take a responsive, mobile-first approach to ensure your product looks and functions flawlessly across all devices, from massive desktop monitors to small smartphone screens.',
+        'Yes. Designs are responsive and mobile-first, so your product works on everything from large monitors to small phones.',
     },
     {
-      question: 'What do we receive at the end of the project?',
+      question: 'What do I receive at the end of the project?',
       answer:
         'You will receive a perfectly organized Figma file containing all screens, an interactive prototype, and a complete design system (colors, typography, components) ready for your developers to implement.',
     },
@@ -61,9 +61,9 @@ export default function FigmaDesign() {
   return (
     <div>
       <ServiceHero
-        title="Interfaces That Drive"
-        highlightedText="Engagement"
-        description="We craft beautiful, user-centric interfaces in Figma that provide seamless experiences, intuitive navigation, and massive conversion rates."
+        title="Interfaces People Find"
+        highlightedText="Easy to Use"
+        description="Clean Figma interfaces with clear navigation, designed by people I trust and managed by me from brief to handover."
       />
 
       <AuditBanner serviceName="Figma UI/UX Design" />
@@ -78,25 +78,21 @@ export default function FigmaDesign() {
             <div className="bg-zinc-800/50 p-6 rounded-2xl border border-zinc-700/50 hover:bg-zinc-800 transition-colors">
               <h3 className="text-xl font-bold text-white mb-2">User-Centered Logic</h3>
               <p className="text-zinc-400">
-                A great product can easily fail if it&apos;s confusing. We bridge the gap between
-                complex software and human interaction, ensuring every click feels natural and
-                intentional.
+                A great product can easily fail if it&apos;s confusing. The design connects complex software with the people using it, so each step feels natural.
               </p>
             </div>
 
             <div className="bg-zinc-800/50 p-6 rounded-2xl border border-zinc-700/50 hover:bg-zinc-800 transition-colors">
-              <h3 className="text-xl font-bold text-white mb-2">Frictionless Conversions</h3>
+              <h3 className="text-xl font-bold text-white mb-2">Clear User Journeys</h3>
               <p className="text-zinc-400">
-                We map out user journeys meticulously to remove any roadblocks. By designing for
-                usability, we guide your users effortlessly toward your conversion goals, driving up
-                your ROI.
+                User journeys are mapped out to remove roadblocks, so people can reach their goal with less effort.
               </p>
             </div>
 
             <div className="bg-zinc-800/50 p-6 rounded-2xl border border-zinc-700/50 hover:bg-zinc-800 transition-colors">
               <h3 className="text-xl font-bold text-white mb-2">Rapid Iteration</h3>
               <p className="text-zinc-400">
-                Through interactive prototyping in Figma, we test and refine ideas before a single
+                Through interactive prototyping in Figma, ideas are tested and refined before a single
                 line of code is written, saving you significant time and development costs.
               </p>
             </div>
@@ -116,7 +112,7 @@ export default function FigmaDesign() {
 
       <ServiceCards
         title="UI/UX Services"
-        description="From raw concepts to fully interactive prototypes, we handle the complete design lifecycle."
+        description="From raw concepts to fully interactive prototypes, the whole design process is covered."
         cards={cards}
       />
 
@@ -130,7 +126,7 @@ export default function FigmaDesign() {
       <FAQ
         faqs={figmaFaqs}
         title="UI/UX Design FAQs"
-        description="Everything you need to know about our Figma design process and how it maximizes your software's potential."
+        description="Everything you need to know about the Figma design process."
       />
       <Contact />
     </div>

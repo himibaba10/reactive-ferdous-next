@@ -35,7 +35,7 @@ export default function AuditBannerMotion({
               Get a Free <span className="text-secondary">{serviceName} Audit</span>
             </h2>
             <p className="text-zinc-300 text-lg">
-              We will review what you have and tell you exactly what we would change. No cost, no
+              I will review what you have and tell you what I would change. No cost, no
               obligation.
             </p>
           </div>
@@ -51,7 +51,7 @@ export default function AuditBannerMotion({
             rel="noopener noreferrer"
             className="text-sm text-zinc-400 hover:text-zinc-200 underline underline-offset-4 transition-colors"
           >
-            Or message us on WhatsApp
+            Or message me on WhatsApp
           </a>
         </div>
       </m.div>

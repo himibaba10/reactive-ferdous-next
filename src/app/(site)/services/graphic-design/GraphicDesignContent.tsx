@@ -23,13 +23,13 @@ export default function GraphicDesign() {
     {
       title: 'Banner Design',
       description:
-        'Engaging web and print banners designed to drive clicks and clearly communicate your message.',
+        'Engaging web and print banners that communicate your message clearly.',
       icon: <MdViewDay />,
     },
     {
       title: 'Social Media Graphics',
       description:
-        'Optimized, shareable graphics tailored for Instagram, Facebook, LinkedIn, and Twitter to boost engagement.',
+        'Optimized, shareable graphics tailored for Instagram, Facebook, LinkedIn, and Twitter to share.',
       icon: <MdOutlineShare />,
     },
   ];
@@ -39,7 +39,7 @@ export default function GraphicDesign() {
       <ServiceHero
         title="Visual Identities That"
         highlightedText="Stand Out"
-        description="Elevate your brand with premium, eye-catching graphic design. From memorable logos to complete marketing kits, we design visuals that leave a lasting impression."
+        description="Graphic design from logos to full marketing kits, made by designers I trust and managed by me."
       />
 
       <AuditBanner serviceName="Graphic Design" />
@@ -54,9 +54,7 @@ export default function GraphicDesign() {
           language builds trust, conveys professionalism, and separates you from the competition.
         </p>
         <p className="text-zinc-400 text-lg leading-relaxed">
-          Our graphic design services are rooted in strategy. We don&apos;t just make things look
-          good; we ensure your marketing materials, brand guidelines, and digital assets align
-          perfectly with your core business values and speak directly to your target audience.
+          The work starts with your business, not only the look. Marketing materials, brand guidelines and digital assets are matched to what you stand for and who you want to reach.
         </p>
       </section>
 
@@ -69,7 +67,7 @@ export default function GraphicDesign() {
       <DesignGallery
         category="Graphic Design"
         title="Graphic Design Portfolio"
-        description="Explore a selection of our recent branding and graphic design projects."
+        description="Explore a selection of recent branding and graphic design projects."
       />
 
       <Reviews />
