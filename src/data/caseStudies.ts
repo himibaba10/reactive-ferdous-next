@@ -180,4 +180,77 @@ export const caseStudies = [
       role: 'Manager, LRA Services',
     },
   },
+
+  // Ferdous's own demo, not client work: keep that stated wherever it appears.
+  // Figures: both homepages loaded in headless Chrome at 1600x1000 with cache
+  // off and scrolled to the bottom, 25 December 2026.
+  {
+    slug: 'lra-services-gutenberg',
+    published: true,
+    client: 'My own demo',
+    service: { label: 'Web Development', path: '/services/web-development' },
+    date: 'December 2026',
+    demo: {
+      href: 'https://gutenberg.reactiveferdous.com/lra-services/',
+      label: 'See the rebuilt homepage',
+    },
+
+    // --- SEO ---
+    title: 'Elementor to Gutenberg: A Block Theme Rebuild | Ferdous Ahmed',
+    metaDescription:
+      'My own demo: an Elementor homepage rebuilt as a native Gutenberg block theme with patterns, block style variations, block bindings and a custom counter block.',
+    ogImage: '/case-studies/lra-services-gutenberg/hero.webp',
+
+    // --- Header ---
+    h1: 'An Elementor Homepage, Rebuilt as a Native Block Theme',
+    summary:
+      'I built the LRA Services website in Elementor. Afterwards, as my own project, I rebuilt its homepage with native Gutenberg blocks to see what the same design takes without a page builder. It is a demo, not client work.',
+    stack: ['WordPress', 'Gutenberg', 'Full Site Editing', 'Interactivity API'],
+
+    heroImage: {
+      src: '/case-studies/lra-services-gutenberg/hero.webp',
+      alt: 'The LRA Services homepage rebuilt as a Gutenberg block theme',
+      width: 1600,
+      height: 1000,
+    },
+
+    // --- Body ---
+    context:
+      'The starting point was the live LRA Services homepage, a site I originally built with Elementor Pro. The goal was to reproduce its design in a block theme. Only the homepage is rebuilt, and the live client site still runs on Elementor.',
+    problem:
+      'A page builder brings its own markup, stylesheets and plugins to every page. I wanted to find out how much of this design WordPress can handle on its own, and where custom code is still needed.',
+    approach: [
+      {
+        title: 'Patterns and theme.json',
+        body: 'Each homepage section is a block pattern. Colours, type and spacing come from theme.json, with block style variations for buttons, cards and section backgrounds.',
+      },
+      {
+        title: 'Custom code only where needed',
+        body: 'The counting statistics are a custom block built on the Interactivity API, the services slider is a small script, and the FAQ uses the core accordion block.',
+      },
+      {
+        title: 'Shared details and lean styles',
+        body: 'Contact details in the header and footer come from one settings source through block bindings. Each section has its own stylesheet, loaded only on pages that use it.',
+      },
+    ],
+    results: [
+      {
+        label: 'Elements on the page',
+        value: '1,074 → 480',
+        note: 'Elementor original vs block theme',
+      },
+      { label: 'Stylesheet files', value: '39 → 5' },
+      { label: 'Network requests', value: '58 → 41' },
+    ],
+    proof: [
+      {
+        src: '/case-studies/lra-services-gutenberg/proof-1.webp',
+        alt: 'The FAQ section and footer of the block theme rebuild',
+        caption:
+          'The FAQ and footer. Leaner markup did not make the page lighter yet: it transfers about 709 KB against 487 KB for the original, so that is the next thing to work on.',
+        width: 1600,
+        height: 810,
+      },
+    ],
+  },
 ];

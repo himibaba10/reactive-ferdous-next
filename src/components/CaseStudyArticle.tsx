@@ -31,6 +31,7 @@ export type CaseStudyData = {
   }[];
   testimonial?: { quote: string; author: string; role?: string };
   pdf?: string;
+  demo?: { href: string; label: string };
 };
 
 export function CaseStudyNotFound() {
@@ -92,6 +93,19 @@ export default function CaseStudyArticle({ study }: { study: CaseStudyData }) {
               </li>
             ))}
           </ul>
+        )}
+
+        {study.demo && (
+          <p className="mt-8">
+            <a
+              href={study.demo.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-secondary underline underline-offset-4"
+            >
+              {study.demo.label}
+            </a>
+          </p>
         )}
 
         <dl className="mt-8 flex flex-wrap gap-x-10 gap-y-3 text-sm">
