@@ -254,4 +254,78 @@ export const caseStudies = [
       },
     ],
   },
+
+  // Ferdous's own demo of a fictional brand, not client work: keep that stated.
+  // Figures: PageSpeed Insights, mobile home page, one run, 28 December 2026.
+  {
+    slug: 'ember-oak',
+    published: true,
+    client: 'My own demo',
+    service: { label: 'Web Development', path: '/services/web-development' },
+    date: 'December 2026',
+    demo: {
+      href: 'https://gutenberg.reactiveferdous.com/ember-oak/',
+      label: 'Visit the demo shop',
+    },
+
+    // --- SEO ---
+    title: 'WooCommerce Block Theme with Custom Blocks | Ferdous Ahmed',
+    metaDescription:
+      'My own demo: a WooCommerce candle shop built as a block theme with custom Gutenberg blocks, SSLCommerz on the block checkout and a contact form without a form plugin.',
+    ogImage: '/case-studies/ember-oak/hero.webp',
+
+    // --- Header ---
+    h1: 'A WooCommerce Shop a Client Can Edit Without Breaking It',
+    summary:
+      'Ember & Oak is a fictional candle brand. I built its shop as a block theme with custom Gutenberg blocks, to show what a client-safe store looks like without a page builder. It is a demo, not client work: no real orders are taken.',
+    stack: ['WordPress', 'WooCommerce', 'Gutenberg', 'TypeScript', 'Interactivity API'],
+
+    heroImage: {
+      src: '/case-studies/ember-oak/hero.webp',
+      alt: 'The Ember & Oak home page, a dark candle shop design',
+      width: 1280,
+      height: 809,
+    },
+
+    // --- Body ---
+    context:
+      'I wanted to go deeper into custom Gutenberg work on a complete shop: home, shop, product, basket, checkout and order pages, designed first and then built as a block theme with its own blocks plugin.',
+    problem:
+      'A shop owner needs to change words and photos without breaking the layout, and WooCommerce has its own blocks, rules and payment plugins that a custom design has to work with. SSLCommerz, for example, did not appear on the block checkout at all.',
+    approach: [
+      {
+        title: 'Core blocks first, custom where needed',
+        body: 'The design is held in theme.json and homepage sections are patterns. Eight custom blocks cover what core could not, including a product highlight that adds to the basket without reloading the page and a free delivery meter.',
+      },
+      {
+        title: 'Made WooCommerce fit the design',
+        body: 'I styled the basket, checkout and order pages, added a button to remove items at checkout, and registered SSLCommerz as a block payment method from my own plugin, without editing its files. Card payments run in test mode.',
+      },
+      {
+        title: 'A contact form without a form plugin',
+        body: 'My own block and REST endpoint check and save each message in the dashboard, with a honeypot, a sending limit and an email designed in the colours of the theme.',
+      },
+    ],
+    results: [
+      { label: 'PageSpeed performance', value: '97', note: 'Demo home page, mobile, one run' },
+      { label: 'PageSpeed accessibility', value: '100' },
+      { label: 'PageSpeed best practices', value: '100' },
+    ],
+    proof: [
+      {
+        src: '/case-studies/ember-oak/proof-1.webp',
+        alt: 'The basket page with the free delivery meter above the totals',
+        caption: 'The basket, with the free delivery meter and sales tax.',
+        width: 1440,
+        height: 900,
+      },
+      {
+        src: '/case-studies/ember-oak/proof-2.webp',
+        alt: 'The contact page with the message form beside quick answers',
+        caption: 'The contact page, built from my own form block and core columns.',
+        width: 1251,
+        height: 878,
+      },
+    ],
+  },
 ];
